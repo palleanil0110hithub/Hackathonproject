@@ -1,16 +1,16 @@
 // ==== PRODUCTS DATA ====
 const products = [
-  { id: 1, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://tse3.mm.bing.net/th/id/OIP.JVAiUAQQOgGdimuUfP_UCAHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" },
-  { id: 2, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://tse4.mm.bing.net/th/id/OIP.yday_vu0kbSvZRp3azfsBwHaLG?rs=1&pid=ImgDetMain&o=7&rm=3" },
-  { id: 3, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://img.freepik.com/premium-photo/college-boy-blazer-jeans-athletic-build-approachable-smile-isolated-white_878783-14487.jpg" },
-  { id: 4, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://static.vecteezy.com/system/resources/previews/053/066/177/non_2x/handsome-man-in-casual-white-shirt-and-sunglasses-isolated-on-transparent-background-png.png" },
-  { id: 5, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://static.vecteezy.com/system/resources/previews/053/066/177/non_2x/handsome-man-in-casual-white-shirt-and-sunglasses-isolated-on-transparent-background-png.png" },
-  { id: 6, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" },
-  { id: 7, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://www.shutterstock.com/image-photo/cool-fashion-model-walking-one-600nw-2137576329.jpg" },
-  { id: 8, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://www.shutterstock.com/image-photo/cool-fashion-model-walking-one-600nw-2137576329.jpg" },
-  { id: 9, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://thumbs.dreamstime.com/b/young-man-standing-white-background-legs-crossed-looks-down-to-side-wearing-glasses-green-suit-jacket-young-118061304.jpg" },
-  { id: 10, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://c8.alamy.com/comp/K223G0/stylish-smiling-young-man-wearing-in-jacket-isolated-on-white-K223G0.jpg" },
-  { id: 11, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://c8.alamy.com/comp/K223G0/stylish-smiling-young-man-wearing-in-jacket-isolated-on-white-K223G0.jpg" },
+  { id: 111, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://c.wallhere.com/photos/96/19/women_model_Russian_looking_at_viewer-1526151.jpg!d" },
+  { id: 121, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://tse4.mm.bing.net/th/id/OIP.yday_vu0kbSvZRp3azfsBwHaLG?rs=1&pid=ImgDetMain&o=7&rm=3" },
+  { id: 31, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://i.pinimg.com/originals/51/cb/6c/51cb6cd76174a998cf4b703dbd322da5.jpg" },
+  { id: 41, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://static.vecteezy.com/system/resources/previews/053/066/177/non_2x/handsome-man-in-casual-white-shirt-and-sunglasses-isolated-on-transparent-background-png.png" },
+  { id: 51, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://static.vecteezy.com/system/resources/previews/053/066/177/non_2x/handsome-man-in-casual-white-shirt-and-sunglasses-isolated-on-transparent-background-png.png" },
+  { id: 61, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" },
+  { id: 71, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://www.shutterstock.com/image-photo/cool-fashion-model-walking-one-600nw-2137576329.jpg" },
+  { id: 81, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://www.shutterstock.com/image-photo/cool-fashion-model-walking-one-600nw-2137576329.jpg" },
+  { id: 91, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://thumbs.dreamstime.com/b/young-man-standing-white-background-legs-crossed-looks-down-to-side-wearing-glasses-green-suit-jacket-young-118061304.jpg" },
+  { id: 101, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://c8.alamy.com/comp/K223G0/stylish-smiling-young-man-wearing-in-jacket-isolated-on-white-K223G0.jpg" },
+  { id: 1111, brand: "Indian Garage", description: "Men's cotton relaxed fit shirt", price: 99, image: "https://c8.alamy.com/comp/K223G0/stylish-smiling-young-man-wearing-in-jacket-isolated-on-white-K223G0.jpg" },
 ];
 
 // ==== GLOBAL CART ====
