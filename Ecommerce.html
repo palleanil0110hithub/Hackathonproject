@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./Ecommerce.css">
+      <!-- using tailwindcss with out writing separate css file-->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body{
+            .myntra-pink{       
+                color: #ff3f59;
+            }
+            .myntra-hover-pink:hover {
+            color: #ff3f6c;
+            }
+            .img {
+                width: 30%;
+            }
+
+
+        }
+    </style>
+
+</head>
+
+<body class="bg-gray">
+
+    <header class="bg-white shadow">
+        <div class="container mx-auto px-10 py-4 flex item-center justify-between">
+            <a href="#" class="text-3xl font-bold myntra-pink">
+                <img src="./myntra-logo.png" width="1   0%">
+                
+                <p>E-commerce</p>
+            </a>
+            
+
+            <!-- Navigation Links -->
+            <nav class="hidden md:flex flex-grow justify-center space-x-6 text-sm font-semibold uppercase">
+                <a href="./Ecommerce.html" class="py-4 myntra-hover-pink border-b-2 border-transparent hover:border-myntra-pink transition-colors duration-300">Men</a>
+                <a href="#" class="py-4 myntra-hover-pink border-b-2 border-transparent hover:border-myntra-pink transition-colors duration-300">Women</a>
+                <a href="#" class="py-4 myntra-hover-pink border-b-2 border-transparent hover:border-myntra-pink transition-colors duration-300">Kids</a>
+                <a href="#" class="py-4 myntra-hover-pink border-b-2 border-transparent hover:border-myntra-pink transition-colors duration-300">Home & Living</a>
+                <a href="#" class="py-4 myntra-hover-pink border-b-2 border-transparent hover:border-myntra-pink transition-colors duration-300">Beauty</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+
+                <div class="relative hidden lg:block">
+                    <input type="text" placeholder="Search for products..." class="pl-10 pr-4 py-2 w-full max-w-xs rounded-md bg-gray-100 border border-transparent focus:border-gray-300 focus:bg-white focus:outline-none transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 absolute left-3 top-1/2 -translate-y-1/2 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </div>
+
+                
+                <div class="flex space-x-4 text-gray-600">
+                    <!-- Profile Icon -->
+                    <button class="flex flex-col items-center hover:myntra-pink transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg>
+                        <span class="text-xs font-semibold mt-1 hidden md:block">Profile</span>
+                    </button>
+                    <!-- Cart Icon with counter -->
+                    <a href="#" class="relative flex flex-col items-center hover:myntra-pink transition-colors duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.186 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span class="absolute -top-1 right-0 myntra-bg-pink text-white text-xs rounded-full h-4 w-4 flex items-center justify-center">3</span>
+                        <span class="text-xs font-semibold mt-1 hidden md:block">Bag</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="px-10 mt-10 flex justify-end">
+        <div class="products-container">
+            <div class="product-div">
+                <div class="product-img">
+                    <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+                </div>
+                <div class="product-brand">
+                    <p>Indian garage</p>
+                </div>
+                <div class="product-description">
+                    <p>Men's cotton relaxed fit shirt</p>
+                </div>
+                <div class="product price">
+                    <p>$99</p>
+                </div>
+                <div class="product-buttons">
+                    <button class="buy-now">Buy Now</button>
+                    <button class="add-cart">Add to Cart</button>
+                </div>
+            </div>
+        <!-- Repeat for other products -->
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-div">
+            <div class="product-img">
+                <img src="https://5.imimg.com/data5/XO/AE/MY-39077357/mens-check-shirts-1000x1000.jpg" alt="shirt">
+            </div>
+            <div class="product-brand">
+                <p>Indian garage</p>
+            </div>
+            <div class="product-description">
+                <p>Men's cotton relaxed fit shirt</p>
+            </div>
+            <div class="product price">
+                <p>$99</p>
+            </div>
+            <div class="product-buttons">
+                <button class="buy-now">Buy Now</button>
+                <button class="add-cart">Add to Cart</button>
+            </div>
+        </div>
+        
+    </div>
+
+    </main>
+
+
+</body>
+</html>
